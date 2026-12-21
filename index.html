@@ -18,7 +18,14 @@
     />
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <main id="startup-fallback" style="min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:32px;text-align:center;background:linear-gradient(145deg,#1d2f57,#294477);color:#fff;font-family:Georgia,serif">
+        <p style="font:600 11px Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:#b9acd8">Luxury Alpine Living</p>
+        <h1 style="font-size:clamp(38px,7vw,76px);font-weight:400;margin:22px 0 12px">HALDEN PEAKS</h1>
+        <p style="font:14px Arial,sans-serif;letter-spacing:.12em">LIVE ABOVE THE PINES.</p>
+        <p style="font:12px Arial,sans-serif;opacity:.7;margin-top:28px">Loading the interactive residence experience…</p>
+      </main>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
